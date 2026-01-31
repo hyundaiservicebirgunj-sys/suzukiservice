@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saniya Enterprises - Authorized Suzuki Service Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .top-bar {
+            background: #003366;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 16px;
+        }
+        .top-bar .logo {
+            height: 90px;
+            width: 180px;               /* doubled length/width */
+            object-fit: contain;
+            filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.7));
+            animation: pulseGlowRotate 8s linear infinite;
+        }
+        @keyframes pulseGlowRotate {
+            0% {
+                transform: scale(1) rotate(0deg);
+                filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.4));
+            }
+            25% {
+                transform: scale(1.05) rotate(90deg);
+                filter: drop-shadow(0 0 14px rgba(255, 215, 0, 0.7));
+            }
+            50% {
+                transform: scale(1.08) rotate(180deg);
+                filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.9));
+            }
+            75% {
+                transform: scale(1.05) rotate(270deg);
+                filter: drop-shadow(0 0 14px rgba(255, 215, 0, 0.7));
+            }
+            100% {
+                transform: scale(1) rotate(360deg);
+                filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.4));
+            }
+        }
+        .top-bar .call {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 123, 255, 0.8), rgba(0, 51, 102, 0.9)), url('https://az-ci-afde-prd-nexa-01-dkcjcehxewgpebhe.z01.azurefd.net/dist/assets/images/ciaz-exterior/0.webp');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 140px 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 60px 20px;
+            background: white;
+            text-align: center;
+        }
+        .feature {
+            padding: 30px;
+        }
+        .feature i {
+            font-size: 3rem;
+            color: #007bff;
+            margin-bottom: 20px;
+        }
+        .booking-section {
+            background: #f1f3f5;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .submit-btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        .whatsapp-float a {
+            display: flex;
+            align-items: center;
+            background: #25D366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            font-weight: bold;
+        }
+        .whatsapp-float i {
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.2rem; }
+            .top-bar { 
+                flex-direction: column; 
+                gap: 15px; 
+                padding: 20px;
+            }
+            .top-bar .logo {
+                height: 70px;
+                width: 140px;           /* doubled on mobile too */
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <img src="https://cdn.mos.cms.futurecdn.net/Tm5C2rAPo8aWL6dcYhhEq4.png" alt="Suzuki Logo" class="logo">
+        <div class="call">
+            <i class="fas fa-phone"></i> Call Us: 9801121471
+        </div>
+    </div>
+
+    <section class="hero">
+        <h1>Expert Suzuki Service You Can Trust</h1>
+        <p>Authorized Service Center with Certified Technicians and Genuine Suzuki Parts</p>
+        <a href="#booking" class="btn">Book Service Now</a>
+        <a href="tel:+9779801121471" class="btn btn-outline">Call Us</a>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Authorized Service</h3>
+            <p>Certified technicians with official Suzuki training</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-check-circle"></i>
+            <h3>Genuine Parts</h3>
+            <p>100% authentic Suzuki spare parts and accessories</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-trophy"></i>
+            <h3>Quality Service</h3>
+            <p>State-of-the-art equipment and expert care</p>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        <h2>Book Your Service Appointment</h2>
+        <p style="margin: 20px 0;">Fill out the form below and we'll contact you to confirm your appointment</p>
+        
+        <div class="form-container">
+            <form action="#" method="post" onsubmit="alert('Appointment request sent! We will contact you soon.'); return false;">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email (optional)</label>
+                    <input type="email" id="email" placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required placeholder="98XXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label for="vehicle">Select Your Vehicle *</label>
+                    <select id="vehicle" required>
+                        <option value="">Choose your Suzuki model</option>
+                        <option value="breeza">Breeza</option>
+                        <option value="gv-breeza">GV Breeza</option>
+                        <option value="front">Front</option>
+                        <option value="swift">Swift</option>
+                        <option value="ciaz">Ciaz</option>
+                        <option value="ignis">Ignis</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="service-type">Service Type *</label>
+                    <select id="service-type" required>
+                        <option value="">Select service type</option>
+                        <option value="periodic">Periodic Maintenance</option>
+                        <option value="repair">Repair Service</option>
+                        <option value="ac">AC Service</option>
+                        <option value="others">Others</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Notes (Optional)</label>
+                    <textarea id="notes" rows="4" placeholder="Any specific concerns or requirements?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Saniya Enterprises</p>
+        <p>Authorized Suzuki Service Center</p>
+        <p>Murli-13, Birgunj, Nepal | Opposite to Siddhartha School</p>
+        <p>Phone: 9801121471 | 970459800 | WhatsApp: +9779704598000</p>
+    </footer>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/+9779704598000" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
